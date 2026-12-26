@@ -12,6 +12,8 @@ brew install cjshell/tap/cjsh
 
 If you already use `CadenFinley/tap`, [keep your installation current or switch taps](https://github.com/cjshell/homebrew-tap/blob/main/MIGRATION.md).
 
+On Debian, Ubuntu, Fedora, Alpine Linux, or Arch Linux, [install a package](https://cjshell.github.io/cjsh/how-to/install/#package-managers).
+
 For other systems, see the [installation guide](https://cjshell.github.io/cjsh/how-to/install/) or download a [release archive](https://github.com/cjshell/cjsh/releases/latest).
 
 ## Contribute
