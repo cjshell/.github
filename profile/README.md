@@ -1,6 +1,10 @@
-# The CJShell Project
+[![cjsh shows Git command completions in the terminal](https://raw.githubusercontent.com/cjshell/cjsh/master/docs/src/assets/social-preview.png)](https://github.com/cjshell/cjsh)
 
-[CJ’s Shell](https://github.com/cjshell/cjsh) runs POSIX shell scripts and provides an interactive editor with completions, syntax highlighting, and history search.
+**[Try cjsh in your browser](https://cjshell.github.io/cjsh/playground/)** · [Documentation](https://cjshell.github.io/cjsh/) · [Source](https://github.com/cjshell/cjsh) · [Releases](https://github.com/cjshell/cjsh/releases)
+
+Use the same shell syntax in your scripts and at the prompt. CJ’s Shell includes completions, syntax highlighting and history search.
+
+In the playground, press **Ctrl+R** and type `404`. Press **Enter** to count requests for missing pages in a sample log.
 
 ## Install cjsh
 
@@ -18,8 +22,11 @@ For other systems, see the [installation guide](https://cjshell.github.io/cjsh/h
 
 ## Contribute
 
+[Report a shell bug](https://github.com/cjshell/cjsh/issues) or [read the contribution guide](https://github.com/cjshell/cjsh/blob/master/CONTRIBUTING.md).
+
 | Project | Where to contribute |
 | --- | --- |
 | [cjsh](https://github.com/cjshell/cjsh) | Shell, line editor, and documentation |
 | [Homebrew tap](https://github.com/cjshell/homebrew-tap) | Stable and development formulas |
 | [Packaging](https://github.com/cjshell/packaging) | Linux packages and Arch Linux build instructions |
+| [Isocline](https://github.com/cjshell/isocline) | Release mirror for the C11 line editor. Submit changes to [cjsh](https://github.com/cjshell/cjsh). |
